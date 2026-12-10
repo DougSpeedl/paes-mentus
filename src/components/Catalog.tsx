@@ -97,7 +97,7 @@ export function Catalog() {
             animate={{ clipPath: 'inset(0% 0 0% 0%)', opacity: 1 }}
             transition={{ duration: 1.3, ease, delay: 0.15 }}
           >
-            <BrandPhoto id="linha-fatia" alt="Pães de forma Mentu's das versões tradicional, leite e sem casca" sizes="(max-width: 860px) 100vw, 50vw" />
+            <BrandPhoto id="fornada" alt="Pães de hambúrguer dourados nas formas, recém-saídos do forno da Mentu's" sizes="(max-width: 860px) 100vw, 50vw" />
           </motion.div>
         </div>
       </section>

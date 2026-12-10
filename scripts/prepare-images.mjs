@@ -17,7 +17,7 @@ for (const p of packs) {
   await sharp(`${SRC}tabela-${p}.jpg`).webp({ quality: 85 }).toFile(`public/produtos/tabela-${p}.webp`)
 }
 
-for (const f of ['frota', 'linha-fatia', 'mesa', 'gourmet']) {
+for (const f of ['frota', 'linha-fatia', 'mesa', 'gourmet', 'forno', 'fornada']) {
   for (const w of [640, 1280]) {
     await sharp(`${SRC}foto-${f}.jpg`).resize({ width: w, withoutEnlargement: true }).webp({ quality: 80 }).toFile(`public/fotos/${f}-${w}.webp`)
   }
