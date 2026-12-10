@@ -3,3 +3,6 @@ dist
 .taste-skill
 .vercel
 *.tsbuildinfo
+
+.vercel
+.env*
